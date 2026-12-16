@@ -1,6 +1,6 @@
 cask "iruka" do
-  version "1.2.2.0"
-  sha256 "f812edb3681d52b49cf15dbe8cd77e71e5165a4fa4b385de7dab1fa4410fed16"
+  version "1.2.2.1"
+  sha256 "3959a67df152d223723b060072e089fecd8f231e6286fed95460d728c42b6439"
 
   url "https://github.com/dorienh/iruka-releases/releases/download/v#{version}/Iruka-#{version}.dmg"
   name "Iruka"
